@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookstore API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 Bookstore</h1>
+  <table id="booksTable" border="1">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Year</th>
+        <th>Genre</th>
+        <th>Pages</th>
+        <th>Rating</th>
+        <th>Summary</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h2>Add New Book</h2>
+  <form id="bookForm">
+    <input type="text" name="title" placeholder="Title" required>
+    <input type="text" name="author" placeholder="Author" required>
+    <input type="number" name="publishedYear" placeholder="Year" required>
+    <input type="text" name="genre" placeholder="Genre" required>
+    <input type="number" name="pages" placeholder="Pages" required>
+    <input type="number" name="rating" placeholder="Rating" min="0" max="10" required>
+    <input type="text" name="summary" placeholder="Summary" required>
+    <button type="submit">Add Book</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
